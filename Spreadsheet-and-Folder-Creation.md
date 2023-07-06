@@ -15,7 +15,9 @@ This script allows the user to create a new folder and input a time tracking spr
 
 1. Open the application from the main Time Study Automation GUI (found at [application_link]).
 
-2. After opening, a GUI screen should appear.
+2. After opening, a GUI screen should appear:
+
+[![Screenshot-2023-07-06-152826.jpg](https://i.postimg.cc/Nfk9VLxv/Screenshot-2023-07-06-152826.jpg)](https://postimg.cc/QHVdK8Pf)
 
 3. Enter the file name (without a date) when prompted. The script will create the file given the input and the current date, formatted as: 'file_name YYYY-MM-DD'.
 

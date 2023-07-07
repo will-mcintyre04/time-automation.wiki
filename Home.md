@@ -22,7 +22,7 @@ This script provides a graphical user interface (GUI) for automating the Metalum
 [![Screenshot-2023-07-06-150824.jpg](https://i.postimg.cc/J0Rz8513/Screenshot-2023-07-06-150824.jpg)](https://postimg.cc/sQ0r9SG1)
 
 3. Click the "Create Spreadsheet" button to generate a new time study spreadsheet and folder in a specified directory. See the ["Time Study Folder and Spreadsheet Automation"](https://github.com/will-mcintyre04/time-automation/wiki/Spreadsheet-and-Folder-Creation) documentation for usage and more information.
-4. Click the "Update Database" button to update a given database with data from a verified spreadsheet. See the Database Updating Automation documentation for usage and more information.
+4. Click the "Update Database" button to update a given database with data from a verified spreadsheet. See the ["Database Updating Automation"](https://github.com/will-mcintyre04/time-automation/wiki/Database-Update-Automation) documentation for usage and more information.
 
 ---
 

@@ -33,11 +33,11 @@ This script allows the user to create a new folder and input a time tracking spr
 
 This script doesn't require any additional dependencies to be installed as it is packaged as an executable file. If curious, the script relies on the following libraries:
 
-- tkinter: Used to create the graphical user interface (GUI).
-- openpyxl: Used for spreadsheet manipulation.
-- shutil: Used for file operations.
-- os: Used for file and directory operations.
-- datetime: Used to append the current date to the file name.
+- `tkinter`: Used to create the graphical user interface (GUI).
+- `openpyxl`: Used for spreadsheet manipulation.
+- `shutil`: Used for file operations.
+- `os`: Used for file and directory operations.
+- `datetime`: Used to append the current date to the file name.
 
 ---
 

@@ -9,8 +9,8 @@
 
 This script provides a graphical user interface (GUI) for automating the Metalumen time study process. It allows the user to perform two main actions:
 
-1. Creating a new time tracking template folder in a specified directory along with a spreadsheet.
-2. Updating a time-tracking database with a valid spreadsheet.
+1. Creating a new time tracking template folder in a specified directory along with a spreadsheet (see `references/Time Tracking Template v3`) and `Vidoes` folder.
+2. Updating a specified time-tracking database with a valid spreadsheet.
 
 ---
 

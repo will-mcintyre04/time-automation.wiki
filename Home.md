@@ -16,7 +16,7 @@ This script provides a graphical user interface (GUI) for automating the Metalum
 
 ## Usage
 
-1. Launch the Automation GUI by accessing the [`.exe`](https://drive.google.com/file/d/1afl8weB4m37HiVd-XIYmysF9lYuUKci1/view?usp=sharing).
+1. Launch the Automation GUI by accessing the [`.exe`](https://drive.google.com/file/d/1ryz9c-6N8hgT8R8zdiBeNg5aCCKWsj1G/view?usp=sharing).
 2. After opening, a GUI screen should appear:
 
 [![Screenshot-2023-07-06-150824.jpg](https://i.postimg.cc/J0Rz8513/Screenshot-2023-07-06-150824.jpg)](https://postimg.cc/sQ0r9SG1)

@@ -9,6 +9,8 @@
 
 This script allows the user to create a new folder and input a time tracking spreadsheet (copied from `J:\6.0 - Designer Folders\Will\Time Study Forms\Time Tracking Template v3`) with the same name and a 'Videos' folder within it. The script provides a Graphical User Interface (GUI) for the user to input the file name and destination folder path or use the default values. It is designed to standardize time-tracking documentation and increase efficiency in making folders.
 
+See below for a screenshot of the `Time Tracking Templatev3.xlsm` file that is created.
+
 <div align="center">
 <img src="https://i.postimg.cc/yxJxXCk6/Screenshot-2023-07-07-071514.jpg"></img>
 </div>
@@ -17,7 +19,7 @@ This script allows the user to create a new folder and input a time tracking spr
 
 ## Usage
 
-1. Open the application from the main Time Study Automation GUI (found at [application_link]).
+1. Open the application from the main Time Study Automation GUI (download found [here](https://drive.google.com/file/d/1ryz9c-6N8hgT8R8zdiBeNg5aCCKWsj1G/view?usp=sharing)).
 
 2. After opening, a GUI screen should appear:
 

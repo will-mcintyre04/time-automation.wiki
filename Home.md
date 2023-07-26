@@ -26,6 +26,17 @@ This script provides a graphical user interface (GUI) for automating the Metalum
 
 ---
 
+## Dependencies:
+- `tkinter`: Used to create the graphical user interface (GUI).
+- `subprocess`: Used to call external scripts.
+- `os`: Used for file and directory operations.
+- `PIL` (Python Imaging Library): Adds Tkinter GUI support for opening and manipulating image file formats.
+- `sqlite`: Used to connect to the SQLite database.
+- `openpyxl`: Used to load and manipulate Excel spreadsheets.
+- `webbrowser`: Provides a high-level interface to display web-based documents to users.
+
+---
+
 ## Support
 
 For any issues or inquiries, please contact Will McIntyre at WMcIntyre@metalumen.com.
